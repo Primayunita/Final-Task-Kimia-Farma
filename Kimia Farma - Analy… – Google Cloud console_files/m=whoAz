@@ -1,0 +1,12 @@
+"use strict";this.default_r_tvffkgi=this.default_r_tvffkgi||{};(function(_){var window=this;
+try{
+_.Mh("whoAz");
+var GSr,HSr;GSr=function(a){if(a&1){const b=_.m();_.H(0,"cfc-message",6)(1,"cfc-message-text");_.O(2,0);_.I();_.H(3,"cfc-message-actions")(4,"button",7);_.P("click",function(){_.p(b);const c=_.R();return _.r(c.retry())});_.O(5,1);_.I()()()}};HSr=function(a){if(a&1){const b=_.m();_.H(0,"cfc-message",8)(1,"cfc-message-text");_.O(2,2);_.I();_.H(3,"cfc-message-actions")(4,"button",7);_.P("click",function(){_.p(b);const c=_.R();return _.r(c.dismiss())});_.O(5,3);_.I()()()}};
+_.KZc=class{constructor(){this.cdr=_.l(_.ln);this.store=_.l(_.Mk);this.onDestroy=new _.of;this.showMutateError=this.showFetchError=!1}ngOnInit(){const a=this.store.select(_.vSr,{key:"mutate"}).pipe(_.Ef(this.onDestroy)),b=this.store.select(_.vSr,{key:"fetch"}).pipe(_.Ef(this.onDestroy));_.je([a,b]).subscribe(([c,d])=>{this.showFetchError=d.isActive;this.showMutateError=!this.showFetchError&&c.isActive;this.cdr.markForCheck()})}dismiss(){this.store.dispatch((0,_.lSr)({key:"mutate"}));this.cdr.markForCheck()}retry(){this.store.dispatch((0,_.mSr)());
+this.cdr.markForCheck()}ngOnDestroy(){this.onDestroy.next()}};_.KZc.\u0275fac=function(a){return new (a||_.KZc)};
+_.KZc.\u0275cmp=_.z({type:_.KZc,selectors:[["cfc-purview-picker-starred-errors"]],decls:2,vars:2,consts:()=>[" Stars are not currently available. "," Retry "," Unable to update stars. Please try again. "," Dismiss ",["class","cfctest-fetch-error-message","type","error",4,"ngIf"],["class","cfctest-mutate-error-message","type","error",4,"ngIf"],["type","error",1,"cfctest-fetch-error-message"],["mat-button","","color","primary",3,"click"],["type","error",1,"cfctest-mutate-error-message"]],template:function(a,
+b){a&1&&_.C(0,GSr,6,0,"cfc-message",4)(1,HSr,6,0,"cfc-message",5);a&2&&(_.G("ngIf",b.showFetchError),_.y(),_.G("ngIf",b.showMutateError))},dependencies:[_.Dn,_.sn,_.Ms,_.zs,_.ws,_.Ks,_.Xp,_.Up,_.Wp,_.Vp,_.Q8],encapsulation:2,changeDetection:0});
+_.Nh();
+}catch(e){_._DumpException(e)}
+}).call(this,this.default_r_tvffkgi);
+// Google Inc.

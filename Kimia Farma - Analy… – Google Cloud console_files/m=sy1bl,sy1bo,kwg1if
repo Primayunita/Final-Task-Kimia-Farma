@@ -1,0 +1,14 @@
+"use strict";this.default_r_tvffkgi=this.default_r_tvffkgi||{};(function(_){var window=this;
+try{
+var mMp=function(a,b){return a.length!==b.length?!1:a.every((c,d)=>c.path===b[d].path)},nMp=function(a){const b=a.children.primary;return b?[...a.segments,...nMp(b)]:a.segments};_.oMp=function(a){(a=a.doc.getElementById("main"))&&a!==document.activeElement&&_.WWa(a)};
+_.pMp=class{constructor(a,b,c){this.childrenOutletContexts=a;this.doc=b;this.router=c;a=c.events.pipe(_.xe(d=>d instanceof _.Gn||d instanceof _.Eh),_.Cf(null),_.sf(),_.xe(([d,e])=>!(d instanceof _.Gn&&e instanceof _.Gn)),_.w(([,d])=>d));b=_.qe(b,"focus",{capture:!0}).pipe(_.If(a),_.xe(([,d])=>d instanceof _.Gn),_.w(([,d])=>d.id),_.Cf(-1));a.pipe(_.w(d=>{var e=this.router.url,f;const h=(f=this.childrenOutletContexts.getContext("primary"))==null?void 0:f.route;f=h?_.Nn(this.router,["."],{relativeTo:h}):
+null;return{event:d,url:e,rootOutletTree:f,activeSandboxId:this.getActiveSandboxId()}}),_.sf(),_.xe(([d])=>d.event instanceof _.Gn)).pipe(_.If(b),_.xe(([[d,e],f])=>{(f=d.event.id===f&&document.activeElement!==document.body||!this.shouldHandleNavigation(d,e))||(d=d.rootOutletTree,e=e.rootOutletTree,d&&e?(d=nMp(d.root),e=nMp(e.root),e=!mMp(d,e)):e=!1,f=!e);return f?!1:!0})).subscribe(()=>{_.oMp(this)},d=>{this.logError(d)})}logError(a){const b=a instanceof Error?a.message:`${a}`;a={stack:a instanceof
+Error?a.stack||"":""};_.ci().logClientError({message:b,metadata:a,eventType:"navigationFocus",eventName:"navigationFocusError",errorExperience:6})}};_.Ll([_.qYa(1,(0,_.xla)(_.Dh)),_.rYa([_.Hn,Document,_.ol])],_.pMp);
+}catch(e){_._DumpException(e)}
+try{
+_.Mh("kwg1if");
+_.aEb=class extends _.pMp{constructor(){const a=_.l(_.Hn),b=_.l(_.Dh),c=_.l(_.ol);super(a,b,c)}shouldHandleNavigation(a,b){return!_.Oh(a.url).getPath().endsWith("rif-empty-page")&&!_.Oh(b.url).getPath().endsWith("rif-empty-page")}getActiveSandboxId(){return null}};_.aEb.\u0275fac=function(a){return new (a||_.aEb)};_.aEb.\u0275prov=_.k({token:_.aEb,factory:_.aEb.\u0275fac,providedIn:"root"});
+_.Nh();
+}catch(e){_._DumpException(e)}
+}).call(this,this.default_r_tvffkgi);
+// Google Inc.
